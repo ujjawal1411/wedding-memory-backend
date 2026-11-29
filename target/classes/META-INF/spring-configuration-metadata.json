@@ -1,0 +1,67 @@
+{
+  "groups": [
+    {
+      "name": "b2",
+      "type": "com.wedding.memorywall.config.B2Properties",
+      "sourceType": "com.wedding.memorywall.config.B2Properties"
+    },
+    {
+      "name": "gdrive",
+      "type": "com.wedding.memorywall.config.GoogleDriveProperties",
+      "sourceType": "com.wedding.memorywall.config.GoogleDriveProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "b2.app-key",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.B2Properties"
+    },
+    {
+      "name": "b2.bucket-name",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.B2Properties"
+    },
+    {
+      "name": "b2.endpoint",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.B2Properties"
+    },
+    {
+      "name": "b2.key-id",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.B2Properties"
+    },
+    {
+      "name": "b2.public-url-base",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.B2Properties"
+    },
+    {
+      "name": "b2.region",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.B2Properties"
+    },
+    {
+      "name": "gdrive.client-id",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.GoogleDriveProperties"
+    },
+    {
+      "name": "gdrive.client-secret",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.GoogleDriveProperties"
+    },
+    {
+      "name": "gdrive.folder-id",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.GoogleDriveProperties"
+    },
+    {
+      "name": "gdrive.refresh-token",
+      "type": "java.lang.String",
+      "sourceType": "com.wedding.memorywall.config.GoogleDriveProperties"
+    }
+  ],
+  "hints": []
+}
